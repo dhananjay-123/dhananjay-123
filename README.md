@@ -24,7 +24,7 @@ Integrated B.Tech + M.Tech in IT at ABV-IIITM Gwalior.
 | <img src="assets/dot-coaching.svg?v=10" width="10" alt=""> **Coaching Platform** | Enquiries, batches, attendance, fees and tests for a coaching institute. |
 | <img src="assets/dot-attendance.svg?v=10" width="10" alt=""> **Smart Attendance** | Biometric attendance with WhatsApp alerts to parents. |
 | <img src="assets/dot-arogyani.svg?v=10" width="10" alt=""> **[Arogyani](https://www.arogyani.in/)** | OPD software for clinics with a live token queue. |
-| <img src="assets/dot-sheredarbar.svg?v=10" width="10" alt=""> **[Sher-e-Darbar](https://www.sheredarbar.com/)** | Hindi and English restaurant site with a scroll-driven 3D opening. |
+| <img src="assets/dot-sheredarbar.svg?v=10" width="10" alt=""> **[Sher-e-Darbar](https://www.sheredarbar.in/)** | Hindi and English restaurant site with a scroll-driven 3D opening. |
 | <img src="assets/dot-inkplay.svg?v=10" width="10" alt=""> **[INKPLAY](https://inkplay-lemon.vercel.app)** | Draw a level on paper, play it as a platformer. |
 | <img src="assets/dot-films.svg?v=10" width="10" alt=""> **Films** | Launch reels and explainers rendered from code with HyperFrames. |
 
